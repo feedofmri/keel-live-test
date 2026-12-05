@@ -20,4 +20,4 @@ def line_total(unit_price: float, quantity: int, percent: float = 0.0) -> float:
 
 def cart_total(lines: list[tuple[float, int, float]]) -> float:
     """Sum of all line totals."""
-    return round(sum(line_total(p, q) for p, q, d in lines), 2)
+    return round(sum(line_total(p, q, d) for p, q, d in lines), 2)
